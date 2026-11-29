@@ -1,0 +1,16 @@
+# APKs are distributed as release assets.
+/dist/
+*.apk
+*.apks
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.key
+*.pem
+.env
+.env.*
+*.log
+*.db
+*.sqlite*
+__pycache__/
